@@ -1,5 +1,11 @@
 # Release Notes
 
+## 2.16.1
+
+- **Find more models in all-models downloads.** In Download Content, you can choose to include restricted or in-development models when downloading simulator objects or R7 models.
+- **Reach Seaview R7 arguments while browsing versions.** The editor opens at the top of the Seaview R7 tab. Make it taller for long command lines, or collapse it to see more versions without losing your edits.
+- **Examples for Seaview R7.** Add an everyday performance trace or a Memory Insights capture from **R7 examples**.
+
 ## 2.16.0
 
 ### Added
