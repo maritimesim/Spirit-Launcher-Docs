@@ -1,6 +1,15 @@
 # Release Notes
 
+## 2.16.2
+
+### Fixed
+
+- **Seaview R7 launch arguments** start collapsed, stay as you left them while you switch tabs, and open in a larger editor when there’s room.
+- **Updated Seaview R7 examples.** The picker is now sorted A–Z. It and the copyable XML show the new overscan, binoculars, overlay, and ship splash options, plus the updated water collision, dynamic wind, and Kelvin wave switches. Your saved arguments stay unchanged.
+
 ## 2.16.1
+
+### Fixed
 
 - **Find more models in all-models downloads.** In Download Content, you can choose to include restricted or in-development models when downloading simulator objects or R7 models.
 - **Reach Seaview R7 arguments while browsing versions.** The editor opens at the top of the Seaview R7 tab. Make it taller for long command lines, or collapse it to see more versions without losing your edits.

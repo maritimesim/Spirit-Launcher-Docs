@@ -174,12 +174,13 @@ If you try to close the window with unsaved simulator configuration changes, Spi
 ### Seaview R7 tab
 
 - Choose the executable to use for this installation. Changing the selection applies immediately; save or discard any pending XML edits first.
-- **R7 launch arguments** starts expanded at the top so you can edit the x64 command line right away. The header stays visible while you scroll through installed versions, and collapsing it keeps your draft. **Find in arguments** locates existing text; use Enter or the arrow buttons to move between matches. **R7 examples** can add a documented argument to the draft or copy reference XML without applying it. Clearing **Use setting** and saving removes the x64 arguments from XML. Legacy x86 argument text is left unchanged.
-- Use **Larger editor** for long command lines, or **Compact editor** to show more of the version list. If the window is too short to enlarge the editor, make Profile Settings taller.
+- **R7 launch arguments** starts collapsed each time you open Profile Settings. It stays expanded or collapsed as you switch tabs within that window. The header stays visible while you scroll through installed versions, and collapsing it keeps your draft.
+- Expand the section to edit the x64 command line. The text box grows when there’s room and shrinks in shorter windows to leave space for the version list. **Find in arguments** locates existing text; use Enter or the arrow buttons to move between matches. **R7 examples** can add an example argument to the draft or copy reference XML without applying it. Clearing **Use setting** and saving removes the x64 arguments from XML. Legacy x86 argument text is left unchanged.
+- For newer R7 builds, **R7 examples** includes overscan, binoculars, the overlay service, ship splash effects, water collision, dynamic wind, and Kelvin waves. If you add the overlay URL, replace the example host and `visualSystemResourceId` with the values for your installation before saving.
 - For an R7 build using UE 5.8, **R7 examples** offers **Everyday performance trace** (a trace folder with dated, per-node files) and **Memory Insights** (a `.utrace` filename and the Unreal startup flags). Choose one, add it to the draft, and edit the example path before saving. If one of its flags is already present, the launcher identifies it and leaves the draft unchanged. Adding `memory` to the everyday R7 channels does not initialize Memory Insights.
 - **Save**, **Discard**, and **Reload** work on the shared XML draft, not just the current tab. **Reload** asks before replacing unsaved changes with what's on disk. Saving affects every profile using the Spirit installation.
 
-![Seaview R7 tab with the pinned Additional Arguments section expanded above the version list](images/seaview-r7-arguments.png)
+![Seaview R7 tab with the R7 launch arguments editor expanded above the version list](images/seaview-r7-arguments.png)
 
 ### Refresh and full rescan
 
