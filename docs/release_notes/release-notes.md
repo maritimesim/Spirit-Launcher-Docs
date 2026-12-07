@@ -1,10 +1,17 @@
 # Release Notes
 
+## 2.16.3
+
+### Fixed
+
+- The launcher stays usable when it can't connect. If a check or download can't finish, you'll see what happened and when to try again. A failed area download no longer shows as successful.
+- Small collapsible bar fix.
+
 ## 2.16.2
 
 ### Fixed
 
-- **Seaview R7 launch arguments** start collapsed, stay as you left them while you switch tabs, and open in a larger editor when there’s room.
+- **Seaview R7 launch arguments** start collapsed, stay as you left them while you switch tabs, and open in a larger editor when there's room.
 - **Updated Seaview R7 examples.** The picker is now sorted A–Z. It and the copyable XML show the new overscan, binoculars, overlay, and ship splash options, plus the updated water collision, dynamic wind, and Kelvin wave switches. Your saved arguments stay unchanged.
 
 ## 2.16.1
@@ -40,7 +47,7 @@
 - **Seamless Sailing settings no longer freezes** while it checks your folders.
 - **More reliable content checks.** Missing folders stay listed as unavailable, "None" is remembered, one bad folder no longer breaks the whole check, and the check no longer gets stuck.
 - **Clearer message for broken folder links.** It tells you where the link points.
-- **Safer content folder changes.** Settings checks folders you choose with Browse and shows any warning next to the folder field. Save checks again before applying the change. Your existing content isn’t moved.
+- **Safer content folder changes.** Settings checks folders you choose with Browse and shows any warning next to the folder field. Save checks again before applying the change. Your existing content isn't moved.
 - **R7 model collections list is tidier.** Download Content only offers real collections from your models folder.
 - General fixes and improvements.
 
