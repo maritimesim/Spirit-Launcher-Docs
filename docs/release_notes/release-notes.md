@@ -1,5 +1,11 @@
 # Release Notes
 
+## 2.16.4
+
+### Fixed
+
+- Right-clicking Config Tool opens the **Open** and **Open and Connect** menu, including after refreshing profiles.
+
 ## 2.16.3
 
 ### Fixed
